@@ -1,4 +1,4 @@
-# Mise-a-jour
+# Mise à jour
 
 Si vous avez déjà installé une version de «*Conseil-Metropolitain*» et voulez 
 installer une version plus récente il est préférable de désinstaller la précédente.
