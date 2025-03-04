@@ -27,7 +27,7 @@ d’abord la case *I Accept the license*», puis cliquez sur le boutons _Continu
 trois actions : 
    - Exécuter le programme.
    - Ouvrir le répertoire où sont les données utilisées par le programme.
-   - Désinstaller le programme.
+   - [Désinstaller](Desinstallation) le programme.
 
     Si le nom du groupe vous convient cliquez sur le bouton _Continue_.
 
