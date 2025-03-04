@@ -1,6 +1,6 @@
 # Fichiers csv
 
-Quand on choisit une métropole dans la liste déroulante ce sont automatiquement les données en vigueur qui sont prises en compte pour les calculs de répartition des sièges. Mais il est possible d’utiliser **vos données**, par exemple pour évaluer l'effet des évolutions démographiques ou de l’arrivée d’une nouvelle commune dans la métropole. Dans ce cas il vous faudra produire un fichier texte respectant ces quelques régles :
+Quand on choisit une métropole dans la liste déroulante ce sont automatiquement les données en vigueur qui sont prises en compte pour les calculs de répartition des sièges. Mais il est possible d’utiliser **vos données**, par exemple pour évaluer l'effet des évolutions démographiques ou l’arrivée d’une nouvelle commune dans la métropole. Dans ce cas il vous faudra produire un fichier texte avec vos noms de communes et leurs populations en respectant ces quelques régles :
 
 - Les lignes vides et les lignes commençant par # sont ignorées. Elle peuvent donc servir à inclure des commentaires.
 - Les autres lignes doivent être constituées de deux champs séparés par un point-virgule : 
@@ -39,6 +39,7 @@ Exemple de contenu avec la ligne nommant les champs transformée en commentaire 
 
 ## Fichiers csv du programme
 
-Le programme utilise en interne des fichiers csv comme décrit ci-dessu.<br/>
-Vous pouvez les consulter [ici](https://github.com/JEAYNE/Conseil-Metropolitain/tree/main/data).
+Le programme utilise en interne des fichiers csv comme décrit ci-dessus.<br/>
+Vous pouvez les consulter [ici](https://github.com/JEAYNE/Conseil-Metropolitain/tree/main/data)
+classés par année d'entrée en vigueur.
 
