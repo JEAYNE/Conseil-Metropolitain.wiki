@@ -3,6 +3,7 @@ Bonjour!
 Cette documentation en ligne remplace la documentation qui fut un temps incluse avec le programme. 
 
 1. Installation
+1. Mise à jour
 1. Désinstallation
 1. Tour d'horizon des fonctionalités
 1. Choisir une métropole (ou charger un fichier)
