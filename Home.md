@@ -12,7 +12,21 @@ Cette documentation en ligne remplace la documentation qui fut un temps incluse 
 
 1. [Fonctionalités](Fonctionnalités)
 
-1. Sieges optionnels (accord local)
+      Chaque point ci-dessous correspond à un onglet du programme.
+
+    - *[B) Données](B_Donnees)*
+
+    - *[C.1) Proportionelle](C1_Proportionnelle)*
+
+    - *[C.2) Plus forte moyenne](C2_Plus-Forte-Moyenne)*
+
+    - *[C.3) d'Office](C3_Siege-d-Office)*
+
+    - *[C.4) Limitations](C4_Limitations)*
+
+    - *[C.5) Sièges optionnels](C5_Sieges-Optionnels)* (accord local)
+
+    - *[D) Résumé](D_Resume)*
 
 1. Les données
 
