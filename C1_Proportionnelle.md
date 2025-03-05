@@ -16,7 +16,7 @@ Dans notre situation on cherche à calculer le nombre de sieges de la commune do
 
  $`SiègesCommunes = HabitantsCommunes . \frac{TotalSièges}{TotalHabitants}`$ [3]
 
-Exemple : 
+### Exemple : 
 
 Si pour une métropole de 220'000 habitants il y a un total de 61 sièges à attribuer, <br/>
 Alors une commune de 15'000 habitant a droit à combien de sièges au conseil métropolitain ?
@@ -25,24 +25,30 @@ Dans notre exemple on déduit de [3] que
 
 $`SiègesCommunes = 15000 \frac{61}{220000} = 4.16 `$ sièges
 
-Si on arrondi à l’entier supérieur ce serait 5 sièges.<br/>
+## Arrondi
+
+On ne peut attribuer à une communes 4.16 sieges ou 0.97 sièges. Il faut arrondir à un nombre entier.
+
+Si on arrondissait à l’entier supérieur 4.1 ou 4.9 donneraient 5 sièges.<br/>
 Avec cette méthode d’arrondi on se retrouver toujours avec plus de sièges attribués que le total de sièges attribuables.
 
-Si on arrondi à l’entier le plus proche ce serait 4 sièges. Mais pour 4.61 ce serait 5 sièges.<br/>
-Avec cette méthode d’arrondi on pourrait se retrouver avec plus de sièges attribués que le total de sièges attribuables.
+Si on arrondissait à l’entier le plus proche 4.1 donnerait 4 sièges, mais 4.9 donnerait 5 sièges.<br/>
+Avec cette méthode d’arrondi on pourrait se retrouver aussi bien avec trop ou pas assez de sièges attribués.
 
-C'est pourquoi la loi impose d’arrondir toujours à l’entier **inférieur**. Donc 4 sièges dans notre exemple.<br/>
+C'est pourquoi la loi impose d’arrondir toujours à l’entier **inférieur**. Donc 4.1 et 4.9 donnent 4 sièges.<br/>
 Avec cette méthode d’arrondi il est certain que tous les sièges attribuables ne seront pas attribués et certaines communes 
-auront malgré tout zéro siège car leur nombre de sièges, à la proportionnelle, est inférieur à 1 donc arrondi à zéro.
+auront, malgré tout, zéro siège car leur nombre de sièges, à la proportionnelle simple, est inférieur à 1 donc arrondi à zéro.
 
-Dans notre exemple une commune de 3500 habitants aurait  $`3500 \frac{61}{220000} = 0.97`$ siège, donc zéro ! 
+Dans notre exemple une commune de 3500 habitants aurait  $`3500 \frac{61}{220000} = 0.97`$ donc zéro siège. 
+
+## Notes
 
 On peut démontrer que :
 
-- statistiquement le nombre de sièges non attribués est proche de $`\frac{NombreDeCommunes}{2}`$ <br/>
+- statistiquement le nombre de sièges non attribués est en général proche de $`\frac{NombreDeCommunes}{2}`$ <br/>
 Dans une métropole de 40 communes cela fait environ 20 sièges non attribués.
 
 - Toute commune qui a une population inférieure à $`\frac{TotalHabitants}{TotalSièges}`$ n’aura aucun siège à la proportionnelle simple.<br/>
 Dans notre exemple cette limite vaut $`\frac{220000}{61} = 3606`$ habitants.
 
-Il existe plusieurs méthodes pour attribuer ces sièges. Dans le cas d’un conseil communautaire la loi dit d’utiliser la méthode «*à la plus forte moyenne*». C’est l’objet de l’onglet suivant...
+Il existe plusieurs méthodes pour attribuer ces sièges vacants. Dans le cas d’un conseil communautaire la loi dit d’utiliser la méthode «*à la plus forte moyenne*». C’est l’objet de l’onglet suivant...
