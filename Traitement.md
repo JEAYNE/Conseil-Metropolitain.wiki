@@ -56,7 +56,9 @@ Le batch ```RunBuild.bat yyyy``` simplifie l'éxecution du script Perl en passan
 #### NOTE
 
 Ces fichiers CSV sont ceux qui seront lus par le programme Conseil-Metropolitain.exe<br/>
-Ils peuvent servir de base pour vos propre fichiers de simulation, mais attention :
+Vous pouvez les consulter [ici](https://github.com/JEAYNE/Conseil-Metropolitain/tree/main/data) classés par année d'entrée en vigueur.
+
+Ils peuvent servir de base pour vos propre [fichiers csv](Fichier-csv) de simulation, mais attention :
 
 - le séparateur est toujours le point-virgule,
 - l'encodage est toujours UTF-8,
