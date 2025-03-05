@@ -21,5 +21,3 @@ Cette documentation en ligne remplace la documentation qui fut un temps incluse 
     1. Comment les fichiers csv utilisées par ce programme ont été [générés](Traitement) ? 
 
     1. Comment créer vos propres [fichiers csv](Fichiers-csv) pour faire des simulations ?
-
-En cas d'erreur ou de manque de clarté dans cette documentation, merci de créer une discussion dans l'outil de [gestion des bugs](https://github.com/JEAYNE/Conseil-Metropolitain/issues) de GitHub.
