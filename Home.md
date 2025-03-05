@@ -18,6 +18,6 @@ Cette documentation en ligne remplace la documentation qui fut un temps incluse 
 
     1. Quelles sont les [sources](Sources) des données utilisées par le programme ?
 
-    1. Comment les fichiers csv utilisés par ce programme ont été [générés](Traitement) ? 
+    1. Comment les fichiers csv utilisés par ce programme ont-ils été [générés](Traitement) ? 
 
     1. Comment créer vos propres [fichiers csv](Fichiers-csv) pour faire des simulations ?
