@@ -7,7 +7,7 @@ Il n'y a qu'une seule source, c'est l'[Insee](https://www.insee.fr/). Mais pour 
 dont on extrait certaines feuilles, et certaines colonnes de ces feuilles.
 
 Note: On parle deS populationS au pluriel car l'Insee comptabilise plusieurs types de populations.<br/>
-Comme indiqué par la loi nous n'utilisons que la *population municipale* (anciennement nommée *population légale*).
+Comme indiqué par la loi nous n'utilisons que la *population municipale*.
 
 <br/>
 
