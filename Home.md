@@ -2,7 +2,7 @@ Bonjour!
 
 Cette documentation en ligne remplace la documentation qui fut un temps incluse avec le programme. 
 
-1. Procédures d'installation/Desinstallation
+1. Procédures
 
     1. [Installation](Installation)
 
