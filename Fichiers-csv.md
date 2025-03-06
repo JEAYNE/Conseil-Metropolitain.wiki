@@ -12,7 +12,7 @@ Quand on choisit une métropole dans la liste déroulante ce sont automatiquemen
 Il est facile de produire ce type de fichier avec un tableur en faisant attention au moment de l'export of format CSV 
 que l'encodage soit UTF-8.
 
-## Exemples
+## Exemple
 
 Exemple de contenu d'un fichier : 
 ```
