@@ -33,7 +33,7 @@ Une commune qui a 3 sièges dans un conseil métropolitain qui en compte 34 a un
 $`Rs = \frac{3}{34} = 0.088 = 8.8\%`$<br/>
 Cette commune représente 8.8% des voix au conseil métropolitain.
 
-# Moyenne (communale)
+## Moyenne (communale)
 
 Ce terme de moyenne, utilisé dans le contexte de  « la proportionnelle à la plus forte moyenne », est le quotient du nombre d’habitants de la commune divisé par le nombre de sièges de la commune.
 
@@ -52,7 +52,7 @@ Chaque représentant de la commune porterait la voix de 4000 habitants. Ce qui (
 
 IMPORTANT : Plus cette moyenne est élevée moins les habitants sont représentés au conseil métropolitain.
 
-# Moyenne (métropolitaine)
+## Moyenne (métropolitaine)
 
 On peut aussi calculer la moyenne au niveau de la métropole : C’est le quotient du nombre d’habitants de la métropole divisé par le nombre de sièges au conseil métropolitain. 
 
@@ -66,7 +66,7 @@ Une métropole de 360'000 habitants qui a 90 sièges à son conseil métropolita
 
 Si dans cette métropole une commune ayant 12'000 habitants a obtenu 2 sièges alors sa moyenne communale est de $`\frac{12000}{2} = 6000`$ habitants par siège. Cette commune peut dire que ses habitants sont sous représentés par rapport à la moyenne métropolitaine. Dans cette commune il faut 6000 habitants pour avoir une voix au conseil métropolitain alors qu’en moyenne il en faut 4000.
 
-# Relation entre Rh Rs et moyennes
+## Relation entre Rh, Rs et moyennes
 
 Un système de représentation ‘à la proportionnelle’ essai de faire en sorte que les représentativités Rh et Rs soient égales.<br/>
 Dans ce cas on a :
@@ -81,6 +81,6 @@ Donc faire en sorte que les représentativités en habitants et en sièges soien
 
 $`Rh = Rs \implies MoyenneMétropolitaine = MoyenneCommunale`$
 
-# Note
+## Note
 
 A la dernière étape du processus d'attribution des sièges la loi donne des critères arithmétiques pour définir quelles communes peuvent profiter des sièges optionnels. Ces critères sont définis en terme de représentativité, alors que tout le reste de la loi utilise la méthode de la plus forte moyenne (communale).
