@@ -16,7 +16,7 @@ que l'encodage soit UTF-8.
 
 Exemple de contenu d'un fichier : 
 ```
- # Simulation de l’arrivée prévue en 2031 de Perpette-les-Oies dans la métropole de Pétaouchnok
+ # Simulation de l’arrivée de Perpette-les-Oies dans la métropole de Pétaouchnok
 
  Pétaouchnok;511684
  Perpette-lès-Oies; 123
