@@ -56,11 +56,11 @@ IMPORTANT : Plus cette moyenne est élevée moins les habitants sont représent�
 
 On peut aussi calculer la moyenne au niveau de la métropole : C’est le quotient du nombre d’habitants de la métropole divisé par le nombre de sièges au conseil métropolitain. 
 
-$`MoyenneMétropolitaine = \frac{PopulationMetropole}{SiègesMetrople}`$
+$`MoyenneMétropolitaine = \frac{PopulationMétropole}{SiègesMétrople}`$
 
 Cette moyenne permet aux communes de savoir si leurs habitants sont plus ou moins bien représentés que la moyenne des habitants de la métropole.
 
-Exemple
+### Exemple
 
 Une métropole de 360'000 habitants qui a 90 sièges à son conseil métropolitain à une moyenne métropolitaine de $`\frac{360000}{90} = 4000` habitants par siège.
 
@@ -75,12 +75,12 @@ $`Rh = Rs \implies \frac{PopulationCommune}{PopulationMétropole} = \frac{Siège
 
 Que l'on peut reformuler en :
 
-$`\frac{SiègesMétropole}{PopulationMétropole} = \frac{SiègesCommune}{PopulationCommune} \implies MoyenneMetropolitaine = MoyenneCommunale`$
+$`\frac{SiègesMétropole}{PopulationMétropole} = \frac{SiègesCommune}{PopulationCommune} \implies MoyenneMétropolitaine = MoyenneCommunale`$
 
 Donc faire en sorte que les représentativités en habitants et en sièges soient égales revient à faire que chaque moyenne communale soit égale à la moyenne métropolitaine.
 
-$`Rh = Rs \implies MoyenneMetropolitaine = MoyenneCommunale`$
+$`Rh = Rs \implies MoyenneMétropolitaine = MoyenneCommunale`$
 
 # Note
 
-A la dernière étape du processus d'attribution des sièges la loi donne des critères arithmetiques pour definir quelles communes peuvent profiter des sieges optionnels. Ces critères sont définis en terme de représentativité, alors que tout le rete de la loi utilise la méthode de la plus forte moyenne (communale).
+A la dernière étape du processus d'attribution des sièges la loi donne des critères arithmétiques pour définir quelles communes peuvent profiter des sièges optionnels. Ces critères sont définis en terme de représentativité, alors que tout le reste de la loi utilise la méthode de la plus forte moyenne (communale).
