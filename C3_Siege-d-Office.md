@@ -4,9 +4,11 @@ Suite à l’application de la proportionnelle à la plus forte moyenne il est q
 
 Cette étape est simple, elle consiste à créer et attribuer d’office un siège à chacune de ces communes.
 
+## Effet collatéral
+ 
 Le malheur est que bien souvent ces communes sont majoritaires, ou presque, et tous les efforts de proportionnalité sont détruits par ces créations et attributions de sièges 'en masse'. La représentativité en siège de toute les communes ayant des sièges va se dégrader et s’écarter de la représentativité en habitants.
 
-La métropole de Aix-Marseille a obtenue une adaptation de son mode de calcul (non prise en charge par ce programme) à cause de ce phénomène.
+> La métropole de Aix-Marseille a obtenue une adaptation de son mode de calcul (non prise en charge par ce programme) à cause de ce phénomène.
 
 ### Exemple réel
 
