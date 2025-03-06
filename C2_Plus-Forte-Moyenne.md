@@ -32,7 +32,7 @@ Et on recommence pour le siège suivant jusqu’à ce que tous les sièges soien
 
 Le fait d’obtenir un siège n’empêche pas une commune d’en obtenir d’autres aux itérations suivantes tant que sa moyenne, malgré l’attribution de nouveaux sièges, se trouve être la plus forte. Ces attributions à répétition concernent les communes les plus peuplées de la métropole. En effet ajouter un siège à une commune avec beaucoup d’habitants ne change pas profondément sa moyenne.
 
-### Exemple :
+### Exemple
 
 Dans notre métropole de 220000 habitants la ville centre a 100700 habitants.<br/>
 Cela lui a donné à l'etape de la proportionelle simple $`100700\frac{61}{220000} = 27.92 = 27`$ sièges.
