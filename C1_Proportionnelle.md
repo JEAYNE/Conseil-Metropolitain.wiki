@@ -16,7 +16,7 @@ Dans notre situation on cherche à calculer le nombre de sieges de la commune do
 
  $`SiègesCommunes = HabitantsCommunes . \frac{TotalSièges}{TotalHabitants}`$ [3]
 
-### Exemple : 
+### Exemple
 
 Si pour une métropole de 220'000 habitants il y a un total de 61 sièges à attribuer, <br/>
 Alors une commune de 15'000 habitant a droit à combien de sièges au conseil métropolitain ?
