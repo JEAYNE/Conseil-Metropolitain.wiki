@@ -19,8 +19,9 @@ pas si vous avez choisi d’installer par-dessus la version déjà installée.
 3) La page «*Select Components*» montre les composants pouvant être installée.
 Laissez coché les 3 modules 'Application' 'Données' 'Librairies' et cliquez sur le boutons _Continue_.
 
-4) A l’affichage de la page «*License Agreement*», sous le texte de la licence, cochez 
-d’abord la case *I Accept the license*», puis cliquez sur le boutons _Continue_.
+4) A l’affichage de la page «*License Agreement*», (ici en [francais](https://www.gnu.org/licenses/gpl-3.0.fr.html#license-text))
+sous le texte de la licence, cochez d’abord la case *I Accept the license*», puis cliquez sur le boutons _Continue_.<br/>
+
 
 5) La page «*Start Menu Shortcut*» propose de référencer le programme dans le groupe
 «*Conseil-Metropolitain*» du menu Démarrer de Windows . Dans ce groupe vous trouverez
