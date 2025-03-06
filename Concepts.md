@@ -12,7 +12,7 @@ Cette valeur est une donnée stable qui ne change pas pendant le processus d’a
 
 Cette valeur dépend de la commune ET, au travers de la population de la métropole, de la population des autres communes. Une commune dont la population augmente au fil des ans peut avoir, malgré tout, sa représentativité en habitants qui baisse si les autres communes croissent plus vite qu’elle, ou si des communes viennent rejoindre la métropole.
 
-### Exemple : 
+### Exemple
 
 Une commune de 12'000 habitants dans une métropole de 600'000 habitants a une représentativité en habitants de 
 $`Rh = \frac{12000}{600000 } =  0.02 = 2\%`$ <br/>
@@ -27,7 +27,7 @@ La représentativité en sièges d’une commune au sein du conseil métropolita
 
 $`Rs = \frac{SiègesCommune}{SiègesMétropole}`$
 
-### Exemple :
+### Exemple
 
 Une commune qui a 3 sièges dans un conseil métropolitain qui en compte 34 a une représentativité en sièges de
 $`Rs = \frac{3}{34} = 0.088 = 8.8\%`$<br/>
@@ -42,7 +42,7 @@ $`MoyenneCommunale = \frac{PopulationCommune}{SiègesCommune}`$
 Cette ‘moyenne’ mêle deux informations de types differents concernant une même commune : son nombre d'Habitants et son nombre de Sièges.
 Elle représente un nombre d’habitants par siège.
 
-### Exemple :
+### Exemple
 
 Une commune de 12'000 habitants qui a 2 sièges au conseil métropolitain a une moyenne de $`\frac{12000}{2} = 6000`$ habitants par siège.<br/>
 Cela signifie que chaque représentant de la commune porte la voix de 6000 habitants.
