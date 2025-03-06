@@ -44,20 +44,18 @@ Alors qu’une commune de 3'500 habitant a obtenu à l’étape de la proportion
 
 On constate qu’un nouveau siège à un fort impact sur la moyenne d’une petite commune, alors qu’un nouveau siège à un impact faible sur la moyenne d’une grande commune.
 
-Quand une petite commune reçoit un siège sa moyenne diminue fortement et lui fait quitter le haut du tableau alors qu'une commune très peuplée reste dans ce haut du tableau et peut donc, quelques iterations plus tard, recevoir d'autres sièges.
+Quand une petite commune reçoit un siège sa moyenne diminue fortement et lui fait quitter le haut du tableau alors qu'une commune très peuplée reste dans ce haut du tableau et peut donc, quelques itérations plus tard, recevoir d'autres sièges.
 
 ## Moyenne APRÈS attribution
 
-Dans la méthode présentée ci-dessus on attribue les sièges en fonction des moyennes obtenues en cas d’attribution du siège : On simule l’attribution d’un siège supplémentaire, on calcule les moyennes, on trie et on attribue le siège à la commune qui a la plus forte moyenne.
+Dans la méthode présentée ci-dessus (qui est la seule méthode légale) on attribue les sièges en fonction des moyennes obtenues en cas d’attribution du siège : On simule l’attribution d’un siège supplémentaire, on calcule les moyennes et on attribue réellement le siège à la commune qui a la plus forte moyenne.
 
-Mais on aurait pu calculer la moyenne en fonction des sièges déjà acquis, et affecter un siège supplémentaire à la commune qui aurait la plus forte moyenne avant d’avoir ce siège.
+Mais on aurait pu calculer la moyenne en fonction des sièges déjà acquis, et attribuer un siège supplémentaire à la commune qui aurait la plus forte moyenne avant d’avoir ce siège.
 
 La différence entre ces deux méthodes est que 
-- dans la première on calcule la moyenne APRÈS avoir attribué le siège (prise en compte de l'état d’arrivée)
-- dans la seconde on calcule la moyenne AVANT d’attribuer le siège (prise en compte de l'état de départ)
+- dans la première (version légale) on calcule la moyenne **APRÈS** avoir attribué le siège (prise en compte de l'état d’arrivée).
+- dans la seconde on calcule la moyenne **AVANT** d’attribuer le siège (prise en compte de l'état de départ).
 
 MAIS ATTENTION : dans le cas particulier de cette étape du processus, où des communes peuvent ne pas avoir de sièges, seule la méthode APRÈS est possible car dans la méthode AVANT on ne pourrait pas calculer la moyenne d'une commune sans sièges car le dénominateur serait nul et la division impossible.
 
-Plus tard dans le processus le problème des communes sans siège ne se posera plus et pourtant ce sera toujours la méthode AVANT qui sera utilisée.
-
-
+Plus tard dans le processus le problème des communes sans siège ne se posera plus et pourtant ce sera toujours la méthode AVANT qui sera la seule légale.
