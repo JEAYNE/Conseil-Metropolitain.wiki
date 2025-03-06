@@ -12,6 +12,8 @@ Cette documentation en ligne remplace la documentation qui fut un temps incluse 
 
 1. [Fonctionalités](Fonctionnalités)
 
+    - [Concepts](Concepts) clés pour comprendre les calculs imposés par la loi.
+
       Chaque point ci-dessous correspond à un onglet du programme.
 
     - *[B) Données](B_Donnees)*
