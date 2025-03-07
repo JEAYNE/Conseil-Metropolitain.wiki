@@ -3,6 +3,8 @@ A cet onglet sont appliquées, dans cet ordre, deux limitations :
 1. Limitation à la moitié des sièges (ne concerne que la ville centre)
 1. Limitation de la taille du conseil quand une commune a obtenue plus de sièges au conseil métropolitain que ce qu'elle a de conseillers municipaux.
 
+:point_right: L’étape suivante étant optionnelle, ou pouvant ne pas faire consensus, les résultats obtenus après l’application de ces deux éventuelles limitations pourront être légalement mis en œuvre.
+
 ## 1. Pas de majorité
 
 Quand la ville centre représente à elle seule plus de 50% de la population de la métropole il est possible qu'elle se retrouve avec plus de 50% des sièges du conseil métropolitain. Ce dépassement n'est pas automatique car l'ajout des [sièges d'office](C3_Siege-d-Office) a diminué les représentativités des communes qui avaient déjà des sièges, au premier rang desquelles la ville centre.
