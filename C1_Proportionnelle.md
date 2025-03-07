@@ -44,7 +44,7 @@ On peut démontrer que :
 - statistiquement le nombre de sièges non attribués est en général proche de $`\frac{NombreDeCommunes}{2}`$ <br/>
 Dans une métropole de 40 communes cela fait environ 20 sièges non attribués.
 
-- Toute commune qui a une population inférieure à $`\frac{TotalHabitants}{TotalSièges}`$ n’aura aucun siège à la proportionnelle simple.<br/>
+- Toute commune qui a une population inférieure à $`\frac{PopulationMétropole}{SiègesMetropole}`$ n’aura aucun siège à la proportionnelle simple.<br/>
 Dans notre exemple cette limite vaut $`\frac{220000}{61} = 3606`$ habitants.
 
-Il existe plusieurs méthodes pour attribuer ces sièges vacants. Dans le cas d’un conseil communautaire la loi dit d’utiliser la méthode «*à la plus forte moyenne*». C’est l’objet de l’[onglet suivant](C2_Plus-Forte-Moyenne)...
+Il existe plusieurs méthodes pour attribuer ces sièges restés vacants à cause des arrondis. Dans le cas d’un conseil communautaire la loi impose d’utiliser la méthode «*à la plus forte moyenne*». C’est l’objet de l’[onglet suivant](C2_Plus-Forte-Moyenne)...
