@@ -38,7 +38,7 @@ Cela lui a donné à l’étape de la proportionnelle simple $`100700\frac{61}{2
 - puis sa moyenne avec 29 sièges serait de $`\frac{100700}{28+1} = 3472.4`$
 - puis sa moyenne avec 30 sièges serait de $`\frac{100700}{29+1} = 3356.6`$
 
-Alors qu’une commune de 3500 habitants a obtenu à l’étape de la proportionnelle simple $`3500\frac{61}{220000} = 0.97 = 0`$ siège.
+Dans cette même métropole une commune de 3500 habitants a obtenu à l’étape de la proportionnelle simple $`3500\frac{61}{220000} = 0.97 = 0`$ siège.
 - Sa moyenne avec 1 siège serait de $`\frac{3500}{0+1} = 3500.0`$
 - puis sa moyenne avec 2 sièges serait de $`\frac{3500}{1+1} = 1750.0`$
 - puis sa moyenne avec 3 sièges serait de $`\frac{3500}{2+1} = 1166.6`$
@@ -57,6 +57,7 @@ La différence entre ces deux méthodes est que
 - dans la première (version légale) on calcule la moyenne **APRÈS** avoir attribué le siège (prise en compte de l'état d’arrivée).
 - dans la seconde on calcule la moyenne **AVANT** d’attribuer le siège (prise en compte de l'état de départ).
 
-MAIS ATTENTION : dans le cas particulier de cette étape du processus, où des communes peuvent ne pas avoir de sièges, seule la méthode APRÈS est possible car dans la méthode AVANT on ne pourrait pas calculer la moyenne d'une commune sans sièges car le dénominateur serait nul et la division impossible.
+MAIS ATTENTION : dans le cas particulier de cette étape du processus, où des communes peuvent ne pas avoir de sièges, seule la méthode **APRÈS** est possible car dans la méthode **AVANT** on ne pourrait pas calculer la moyenne d'une commune sans sièges car le dénominateur serait nul et la division impossible.
 
-Plus tard dans le processus le problème des communes sans siège ne se posera plus et pourtant ce sera toujours la méthode AVANT qui sera la seule légale.
+Dans la suite du processus, quand le problème des communes sans siège ne se posera plus, ça restera la méthode **APRÈS** qui sera la seule légale,
+sauf pour l'accord local où aucune méthode n'est imposée à condition de respecter certains critères de représentativité fixés par la loi et précisés par le conseil constitutionnel.
