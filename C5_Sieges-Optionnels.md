@@ -16,23 +16,30 @@ Les communes peuvent créer jusqu’à 10% de nouveau sièges et les attribuer �
 
 Pas d'autres obligations.
 
-La formule de l'écart est :  $` Écart = 1 - \frac{Rs}{Rh} `$<br/>
-Pour la définition de Rh (Représentativité en Habitants) et Rs (Représentativité en sièges) se reporter à la page sur les [concepts-clés](Concepts)
+La formule de l'écart est :  $` Écart = 100 (\frac{Rs}{Rh} - 1) `$<br/>
+Pour la définition de Rh (Représentativité en Habitants) et Rs (Représentativité en Sièges) se reporter à la page sur les [concepts-clés](Concepts)
+
+| Relation| Écart   | Situation             | Exemple |
+| ------- | ------- | ----------------------| ------: |
+| Rs > Rh | positif | sur-représentation    | +12% |
+| Rs = Rh | nul     | représentation idéale |   0% |
+| Rs < Rh | négatif | sous-représentation   | -23% |
 
 Notons qu’il n’est pas possible de retirer des sièges et qu’attribuer un siège améliore toujours la représentativité en sièges. Donc, si une commune est en surreprésentation il ne sera pas possible de la faire baisser. Il n'y a donc rien à faire (ni arithmétiquement, ni politiquement) avec les communes qui ont un écart de représentativité de plus de +20%. (En général ce sont celles qui ont reçu un siège d'office).
 
 ### Exemple
 
-Pour fixer les idées voici plusieurs cas d’évolutions de l’Écart suite à l’attribution d’un siège
+Pour fixer les idées voici plusieurs cas d’évolutions de l’Écart de représentativité suite à l’attribution d’un siège
 
 | avant | après | valide ? | commentaire |
 | ----: | ----: | :------: | :---------- |
 | +10%  | +15%	| OUI      | on reste dans l’intervalle |
 | -5%   |  +8% 	| OUI      | on reste dans l’intervalle |
-| -5%   | +18% 	| OUI      | on reste dans l’intervalle |
-| -30%  |  -8%	| OUI      | on est rentré dans l’intervalle |
+| -15%  | +18% 	| OUI      | on reste dans l’intervalle |
+| -15%  |  -8% 	| OUI      | on reste dans l’intervalle |
+| -30%  | -18%	| OUI      | on est rentré dans l’intervalle |
 | -30%  | +18%	| OUI      | on est rentré dans l’intervalle |
-| -30%  | -22%  | OUI      | K1 on est toujours hors de l’intervalle mais avec une amélioration |
-| +17%  | +25%  | NON/OUI  | cas général NON car on sort de l’intervalle; OUI si K2 applicable |
-|  -5%  | +25%  | NON/OUI  | cas général NON car on sort de l’intervalle; OUI si K2 applicable |
+| -30%  | -22%  | OUI(K1)  | K1 on est toujours hors de l’intervalle mais avec une amélioration |
+| +17%  | +25%  | NON / OUI(K2) | cas général NON car on sort de l’intervalle; OUI si K2 applicable |
+|  -5%  | +25%  | NON / OUI(K2) | cas général NON car on sort de l’intervalle; OUI si K2 applicable |
 
