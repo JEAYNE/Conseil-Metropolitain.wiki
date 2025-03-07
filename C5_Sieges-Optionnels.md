@@ -23,12 +23,16 @@ Notons qu’il n’est pas possible de retirer des sièges et qu’attribuer un 
 
 ### Exemple
 
-Pour fixer les idées prenons plusieurs cas d’évolutions de l’Écart suite à l’attribution d’un siège
+Pour fixer les idées voici plusieurs cas d’évolutions de l’Écart suite à l’attribution d’un siège
+
 | avant | après | valide ? | commentaire |
 | ----: | ----: | :------: | :---------- |
-| +10%  | +15%	| OK	   | on reste dans l’intervalle |
-| -5%   |  +8% 	| OK	   | on reste dans l’intervalle |
-| -5%   | +18% 	| OK	   | on reste dans l’intervalle |
-| -30%  |  -8%	| OK	   | on est rentré dans l’intervalle |
-| -30%  | +18%	| OK	   | on est rentré dans l’intervalle |
+| +10%  | +15%	| OUI      | on reste dans l’intervalle |
+| -5%   |  +8% 	| OUI      | on reste dans l’intervalle |
+| -5%   | +18% 	| OUI      | on reste dans l’intervalle |
+| -30%  |  -8%	| OUI      | on est rentré dans l’intervalle |
+| -30%  | +18%	| OUI      | on est rentré dans l’intervalle |
+| -30%  | -22%  | OUI      | K1 on est toujours hors de l’intervalle mais avec une amélioration |
+| +17%  | +25%  | NON/OUI  | cas général NON car on sort de l’intervalle; OUI si K2 applicable |
+|  -5%  | +25%  | NON/OUI  | cas général NON car on sort de l’intervalle; OUI si K2 applicable |
 
