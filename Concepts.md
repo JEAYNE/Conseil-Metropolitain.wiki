@@ -45,10 +45,10 @@ Elle représente un nombre d’habitants par siège.
 ### Exemple
 
 Une commune de 12'000 habitants qui a 2 sièges au conseil métropolitain a une moyenne de $`\frac{12000}{2} = 6000`$ habitants par siège.<br/>
-Cela signifie que chaque représentant de la commune porte la voix de 6000 habitants.
+Cela signifie, symboliquement, que chaque représentant de la commune porte la voix de 6000 habitants.
 
 Si cette communes avait 3 sièges sa moyenne serait de  $`\frac{12000}{3} = 4000`$ habitants par siège.<br/>
-Chaque représentant de la commune porterait la voix de 4000 habitants. Ce qui (en théorie) est mieux que 6000.
+Chaque représentant de la commune porterait, symboliquement, la voix de 4000 habitants. Ce qui (en théorie) est mieux que 6000.
 
 IMPORTANT : Plus cette moyenne est élevée moins les habitants sont représentés au conseil métropolitain.
 
@@ -59,17 +59,18 @@ On peut aussi calculer la moyenne au niveau de la métropole : C’est le quotie
 $`MoyenneMétropolitaine = \frac{PopulationMétropole}{SiègesMétrople}`$
 
 Cette moyenne permet aux communes de savoir si leurs habitants sont plus ou moins bien représentés que la moyenne des habitants de la métropole.
+C'est un indicateur de démocratie important.
 
 ### Exemple
 
-Une métropole de 360'000 habitants qui a 90 sièges à son conseil métropolitain à une moyenne métropolitaine de $`\frac{360000}{90} = 4000` habitants par siège.
+Une métropole de 360'000 habitants qui a 90 sièges à son conseil métropolitain à une moyenne métropolitaine de $`\frac{360000}{90} = 4000`$ habitants par siège.
 
 Si dans cette métropole une commune ayant 12'000 habitants a obtenu 2 sièges alors sa moyenne communale est de $`\frac{12000}{2} = 6000`$ habitants par siège. Cette commune peut dire que ses habitants sont sous représentés par rapport à la moyenne métropolitaine. Dans cette commune il faut 6000 habitants pour avoir une voix au conseil métropolitain alors qu’en moyenne il en faut 4000.
 
 ## Relation entre Rh, Rs et moyennes
 
-Un système de représentation ‘à la proportionnelle’ essai de faire en sorte que les représentativités Rh et Rs soient égales.<br/>
-Dans ce cas on a :
+Un système de représentation ‘*à la proportionnelle*’ essai de faire en sorte que les représentativités Rh et Rs soient égales.<br/>
+Dans ce cas idéal on a :
 
 $`Rh = Rs \implies \frac{PopulationCommune}{PopulationMétropole} = \frac{SiègesCommune }{SiègesMétropole}`$
 
