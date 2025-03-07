@@ -43,6 +43,6 @@ Pour fixer les idées voici plusieurs cas d’évolutions de l’Écart de repr�
 | -30%  | -18%	| OUI      | on est rentré dans l’intervalle |
 | -30%  | +18%	| OUI      | on est rentré dans l’intervalle |
 | -30%  | -22%  | OUI(K1)  | K1 on est toujours hors de l’intervalle mais avec une amélioration |
-| +17%  | +25%  | NON / OUI(K2) | cas général NON car on sort de l’intervalle; OUI si K2 applicable |
+| -30%  | +25%  | NON / OUI(K2) | cas général NON car on sort de l’intervalle; OUI si K2 applicable |
 |  -5%  | +25%  | NON / OUI(K2) | cas général NON car on sort de l’intervalle; OUI si K2 applicable |
 
