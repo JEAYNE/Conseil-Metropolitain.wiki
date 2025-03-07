@@ -10,13 +10,13 @@ L’onglet «*C.5) Optionnel*» du programme contient beaucoup d’explications 
 
 ## Le cadre
 
-Les communes peuvent créer jusqu’à 10% de nouveau sièges et les attribuer à des communes. Pour cela la loi indique que le critère pour juger si l’attribution d’un nouveau siège est légale est l’écart entre de représentativité en siège (sur laquelle on peut agir) et la représentativité en habitant (qui est imposée). Cet écart, nous dit la loi, de doit pas excéder 20%. La loi prévoit cependant 2 exceptions où cet écart peut, après attribution d’un siège, ne pas être respecté :
-- K1 : la commune est déjà en dehors de la limite des 20% et lui attribuer un siège la laisse toujours en dehors des 20%
-- K2 : la commune n’a qu’un seul siège obtenu à l’étape de la proportionnelle à la plus forte moyenne, et après attribution d’un deuxième siège elle se retourne hors de la limite des 20 %. Le conseil constitutionnel a ajouté une contrainte à cette exception : Si on fait cela pour une commune on doit le faire aussi pour toutes les autres communes plus peuplées qu’elle et qui, comme elle, n’ont qu’un seul siège obtenu à l’étape de la proportionnelle à la plus forte moyenne.
+Les communes peuvent créer jusqu’à 10% de nouveau sièges et les attribuer à des communes. La loi indique que le critère pour juger de la légalité d'une attribution est l’écart entre la représentativité en siège (sur laquelle on peut agir) et la représentativité en habitant (qui est fixe). Cet écart, nous dit la loi, de doit pas excéder 20%. La loi prévoit cependant 2 exceptions où cet écart maximal de 20% peut, après attribution d’un siège, ne pas être respecté :
+- K1 : la commune est déjà en dehors de la limite des 20% et lui attribuer un siège la laisse toujours en dehors des 20%.
+- K2 : la commune n’a qu’un seul siège obtenu à l’étape de la proportionnelle à la plus forte moyenne, et après attribution d’un deuxième siège elle se retrouve hors de la limite des 20 %. Le conseil constitutionnel a ajouté une contrainte à cette exception : Si on fait cela pour une commune on doit le faire aussi pour toutes les autres communes plus peuplées qu’elle et qui, comme elle, n’ont qu’un seul siège obtenu à l’étape de la proportionnelle à la plus forte moyenne.
 
 Pas d'autres obligations.
 
-La formule de l'écart est :  $` Ecart = 1 - \frac{Rs}{Rh} `$<br/>
+La formule de l'écart est :  $` Écart = 1 - \frac{Rs}{Rh} `$<br/>
 Pour la définition de Rh (Représentativité en Habitants) et Rs (Représentativité en sièges) se reporter à la page sur les [concepts-clés](Concepts)
 
-Notons qu’il n’est pas possible de retirer des sièges et qu’attribuer un siège améliore toujours la représentativité en sièges. Donc, si une commune est en surreprésentation il ne sera pas possible de la faire baisser. Donc on ne peut rien faire avec les communes qui ont un écart de représentativité de plus de +20%. (En général ce sont celles qui ont reçu un siège d'office).
+Notons qu’il n’est pas possible de retirer des sièges et qu’attribuer un siège améliore toujours la représentativité en sièges. Donc, si une commune est en surreprésentation il ne sera pas possible de la faire baisser. Il n'y a donc rien à faire (ni arithmétiquement, ni politiquement) avec les communes qui ont un écart de représentativité de plus de +20%. (En général ce sont celles qui ont reçu un siège d'office).
