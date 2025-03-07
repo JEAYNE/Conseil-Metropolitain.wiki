@@ -19,11 +19,14 @@ Pas d'autres obligations.
 La formule de l'écart est :  $` Écart = 100 (\frac{Rs}{Rh} - 1) `$<br/>
 Pour la définition de Rh (Représentativité en Habitants) et Rs (Représentativité en Sièges) se reporter à la page sur les [concepts-clés](Concepts)
 
-| Relation| Écart   | Situation             | Exemple |
-| ------- | ------- | ----------------------| ------: |
-| Rs > Rh | positif | sur-représentation    | +12% |
-| Rs = Rh | nul     | représentation idéale |   0% |
-| Rs < Rh | négatif | sous-représentation   | -23% |
+> | Relation  | Écart   | Situation             | Exemple |
+> | --------- | ------- | ----------------------| ------: |
+> | Rs = Rh*4 | positif | 4 fois plus           |   +300% |
+> | Rs > Rh   | positif | sur-représentation    |         |
+> | Rs = Rh   | nul     | représentation idéale |      0% |
+> | Rs < Rh   | négatif | sous-représentation   |         |
+> | Rs = Rh/4 | négatif | 4 fois moins          |    -75% |
+> | Rs << Rh  | négatif | cas extrème           |   -100% |
 
 Notons qu’il n’est pas possible de retirer des sièges et qu’attribuer un siège améliore toujours la représentativité en sièges. Donc, si une commune est en surreprésentation il ne sera pas possible de la faire baisser. Il n'y a donc rien à faire (ni arithmétiquement, ni politiquement) avec les communes qui ont un écart de représentativité de plus de +20%. (En général ce sont celles qui ont reçu un siège d'office).
 
