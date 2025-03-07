@@ -1,14 +1,14 @@
 # Attribution de sièges d'office
 
-Suite à l’application de la proportionnelle à la plus forte moyenne il est quasi certain que de nombreuse communes n’aient pas reçu de siège. La raison est que la population de ces communes est nettement inférieure à la moyenne métropolitaine.
+Suite à l’application de la proportionnelle à la plus forte moyenne il est quasi certain que de nombreuses communes n’aient pas reçu de siège. La raison est que la population de ces communes est nettement inférieure à la moyenne métropolitaine.
 
 Cette étape est simple, elle consiste à créer et attribuer d’office un siège à chacune de ces communes.
 
 ## Effet collatéral
  
-Le malheur est que bien souvent ces communes sont majoritaires, ou presque, et tous les efforts de proportionnalité sont détruits par ces créations et attributions de sièges 'en masse'. La représentativité en siège de toute les communes ayant des sièges va se dégrader et s’écarter de la représentativité en habitants.
+Bien souvent ces communes sans sièges sont nombreuses (parfois plus nombreuses que celles ayant au moins un siège), et tous les efforts de proportionnalité sont mis à mal par la création et attribution de nouveaux sièges '*en masse*'. La représentativité en sièges de toutes les communes ayant au moins un siège va se dégrader et s’écarter de la représentativité en habitants. 
 
-> La métropole de Aix-Marseille a obtenue une adaptation de son mode de calcul (non prise en charge par ce programme) à cause de ce phénomène.
+> La métropole de Aix-Marseille a obtenu une adaptation de son mode de calcul (non prise en charge par ce programme) à cause de ce phénomène.
 
 ### Exemple réel
 
@@ -22,7 +22,7 @@ La taille du conseil métropolitain passe donc de 80 à 112 sièges (+ 40%)
 Une commune qui a l’issue de la proportionnelle avait 8 voix représentait 10% du conseil, 
 maintenant elle ne représente plus que 8 voix sur 112 soit 7% des voix, alors que sa population représente toujours 9% de la population de la métropole.
 
-Il y a maintenant 44 communes ayant un seul siège avec des populations allant de 278 à 8071 habitants. Forcément il a une grande distorsion de la représentativité.
+Sur le 53 communes de cet exemple réel, 44 communes (83% !) ont un seul siège. La population de ces 44 communes s’étalant de 278 à 8071 habitants il y a forcément une grande distorsion de la représentativité entre ces communes.
 
 # A suivre
 
