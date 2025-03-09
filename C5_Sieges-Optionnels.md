@@ -64,11 +64,11 @@ Une fois cela compris, il y a deux méthodes pour attribuer ces sièges optionne
 
 > -30% est plus défavorable que -5% qui lui même est plus défavorable que +5% qui est lui même plus défavorable que +30%.
 
-Ce qui les distingue c’est sur quel écart est basé le classement : Çà peut être l’écart qui existe **AVANT** l'attribution le siège, ou bien  l’écart obtenu **APRÈS ** l'attribution du siège. Suivant l’écart choisit les résultats sont très différents.
+Ce qui les distingue c’est sur quel écart est basé le classement : Çà peut être l’écart qui existe **AVANT** l'attribution le siège, ou bien  l’écart obtenu **APRÈS ** l'attribution du siège. Suivant l’écart choisit les résultats seront très différents.
 
-- la méthode **AVANT** tient compte de la représentativité initiale, ce qui peut amener à attribuer un siège à une commune, certes sous-représentée, mais qui après attribution de ce siège se trouvera trop représentée (même si c'est moins de 20%).
+- la méthode **AVANT** tient compte de la représentativité initiale, ce qui peut amener à attribuer un siège à une commune, certes sous-représentée, mais qui après attribution de ce siège se trouvera trop sur-représentée (même si c'est avec un écart moins favorable que +20%).
 
-- la méthode **APRÈS** tient compte de la représentativité finale, ceci évite des sur-représentations trop forte, mais risque d'ignorer de forte sous-représentations (même si c'est moins que -20%)
+- la méthode **APRÈS** tient compte de la représentativité finale, ceci évite des sur-représentations trop forte, mais risque d'ignorer de forte sous-représentations (même si c'est avec un écart plus défavorable que -20%).
 
 A la question "Que vaut-il mieux : rester à -18% ou passer à +18% ?"
 - la méthode **AVANT** répond qu'il vaut quitter le -18% peu importe où ça mènera.
