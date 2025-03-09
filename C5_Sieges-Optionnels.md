@@ -19,7 +19,7 @@ Pas d'autres obligations.
 La formule de l'écart est : $` Écart = 100 \frac{Rs}{Rh} `$<br/>
 
 Mais le programme utilise : **$` Écart = 100 (\frac{Rs}{Rh} - 1) `$**<br/>
-Cette dormulation a l'avantage de donner 0 quand il n'y a pas d'écart, un nombre positif quand il y a une sur-représentation en sièges et un nombre négatif quand il y a une sous-représentation en sièges.
+Cette formulation a l'avantage de donner 0 quand il n'y a pas d'écart, un nombre positif quand il y a une sur-représentation en sièges et un nombre négatif quand il y a une sous-représentation en sièges.
 
 Pour la définition de Rh (Représentativité en Habitants) et Rs (Représentativité en Sièges) se reporter à la page sur les [concepts-clés](Concepts)
 
@@ -57,3 +57,9 @@ Pour fixer les idées voici plusieurs cas d’évolutions de l’Écart de repr�
 | -30%  | +25%  | NON / OUI(K2) | cas général NON car on sort de l’intervalle; OUI si K2 applicable |
 |  -5%  | +25%  | NON / OUI(K2) | cas général NON car on sort de l’intervalle; OUI si K2 applicable |
 
+
+## Application
+
+Une fois cela compris, il y a deux méthodes pour attribuer ces sièges optionnels. Les deux consistent à calculer l’écart et attribuer le siège à celle qui a l’écart le plus défavorable. 
+
+Ce qui les distingue c’est sur quel écart est basé le classement : Çà peut être l’écart qui existe **AVANT **d’attribuer le siège, ou bien  l’écart **APRÈS ** attribution du siège. Suivant l’écart choisit les résultats sont très différents.
