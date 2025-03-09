@@ -60,6 +60,9 @@ Pour fixer les idées voici plusieurs cas d’évolutions de l’Écart de repr�
 
 ## Application
 
-Une fois cela compris, il y a deux méthodes pour attribuer ces sièges optionnels. Les deux consistent à calculer l’écart et attribuer le siège à celle qui a l’écart le plus défavorable. 
+Une fois cela compris, il y a deux méthodes pour attribuer ces sièges optionnels. Les deux consistent à calculer l’écart et attribuer le siège à la commune qui a l’écart le plus défavorable. Le plus défavorable étant une forte valeur négative : -30 est plus défavorable que -5 qui lui même est plus défavorable que +5 qui est lui même plus défavorable que +30.
 
-Ce qui les distingue c’est sur quel écart est basé le classement : Çà peut être l’écart qui existe **AVANT **d’attribuer le siège, ou bien  l’écart **APRÈS ** attribution du siège. Suivant l’écart choisit les résultats sont très différents.
+Ce qui les distingue c’est sur quel écart est basé le classement : Çà peut être l’écart qui existe **AVANT** l'attribution le siège, ou bien  l’écart obtenu **APRÈS ** l'attribution du siège. Suivant l’écart choisit les résultats sont très différents.
+
+IMPORTANT: La méthode basée sur l’écart **APRÈS** attribution est déconseillée dans le cas des métropoles où les sièges de la ville centre excédant la moitié des sièges du conseil métropolitain ont été redistribué à d'autres communes (Onglet Limitations). Cette méthode va en effet attribuer les sièges optionnels à la ville centre afin de retrouver la proportionnalité perdue au moment de l’étape de limitation (et au moment de l'attribution des sièges d’office). Bien que explicitement autorisé par la loi ce n'est pas dans l'esprit de l'accord local...
+
