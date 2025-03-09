@@ -66,12 +66,14 @@ Une fois cela compris, il y a deux méthodes pour attribuer ces sièges optionne
 
 Ce qui les distingue c’est sur quel écart est basé le classement : Çà peut être l’écart qui existe **AVANT** l'attribution le siège, ou bien  l’écart obtenu **APRÈS ** l'attribution du siège. Suivant l’écart choisit les résultats sont très différents.
 
-La divergence des deux méthodes peut être résumée ainsi :
-- la méthode **AVANT**  tient compte de la représentativité initiale, ce qui peut amener à attribuer un siège à une commune, certes sous-représentée, mais qui après attribution de ce siège se trouvera trop représentée (même si c'est moins de 20%). Vaut-il mieux rester à -18 ou passer a +18% ?
-- la méthode **APRÈS** tient compte de la représentativité finale, ceci évite des sur-représentations trop forte, mais risque d'ignorer de forte sous-représentations.
+- la méthode **AVANT** tient compte de la représentativité initiale, ce qui peut amener à attribuer un siège à une commune, certes sous-représentée, mais qui après attribution de ce siège se trouvera trop représentée (même si c'est moins de 20%).
+
+- la méthode **APRÈS** tient compte de la représentativité finale, ceci évite des sur-représentations trop forte, mais risque d'ignorer de forte sous-représentations (même si c'est moins que -20%)
 
 A la question "Que vaut-il mieux : rester à -18% ou passer à +18% ?"
-- la méthode **AVANT** répond il vaut quitter le -18% peut importe où ça mènera.
-- la méthode **APRÈS** répond il faut pas aller à +18% peut importe d'où on vient.
+- la méthode **AVANT** répond qu'il vaut quitter le -18% peu importe où ça mènera.
+- la méthode **APRÈS** répond qu'il ne faut pas aller à +18% peu importe d'où on vient.
 
-IMPORTANT: La méthode basée sur l’écart **APRÈS** attribution n'est pas adaptée aux métropoles dont les sièges de la ville centre excédant la moitié des sièges du conseil métropolitain ont été redistribué à d'autres communes (Onglet Limitations). Cette méthode va en effet attribuer les sièges optionnels (souvent tous les sièges) à la ville centre afin de recréer la proportionnalité perdue au moment de l’étape de limitation (et au moment de l'attribution des sièges d’office). Bien qu'explicitement autorisé par la loi ce n'est pas dans l'esprit d'un accord local ...
+IMPORTANT: La méthode basée sur l’écart **APRÈS** attribution n'est pas adaptée aux métropoles dont les sièges (de la ville centre) qui excédaient la moitié des sièges du conseil métropolitain ont été redistribué à d'autres communes (Onglet [Limitations](Limitations)). Cette méthode va en effet attribuer les sièges optionnels (souvent tous les sièges) à la ville centre afin de recréer la proportionnalité perdue au moment de l’étape de limitation (et au moment de l'attribution des sièges d’office). Bien qu'explicitement autorisé par la loi ce n'est pas dans l'esprit d'un accord local ...
+
+> NOTE: Dans l'application de la proportionnelle à la plus forte moyenne, c'est de la moyenne **APRÈS** attribution du siège qui est utilisée.
