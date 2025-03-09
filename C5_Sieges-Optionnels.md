@@ -10,25 +10,36 @@ L’onglet «*C.5) Optionnel*» du programme contient beaucoup d’explications 
 
 ## Le cadre
 
-Les communes peuvent créer jusqu’à 10% de nouveau sièges et les attribuer à des communes. La loi indique que le critère pour juger de la légalité d'une attribution est l’écart entre la représentativité en siège (sur laquelle on peut agir) et la représentativité en habitant (qui est fixe). Cet écart, nous dit la loi, de doit pas excéder 20%. La loi prévoit cependant 2 exceptions où cet écart maximal de 20% peut, après attribution d’un siège, ne pas être respecté :
+Les communes peuvent créer jusqu’à 10% de nouveau sièges et les attribuer à des communes. La loi indique que le critère pour juger de la légalité d'une attribution est l’écart entre la représentativité en sièges (sur laquelle on peut agir) et la représentativité en habitants (qui est fixe). Cet écart, nous dit la loi, de doit pas excéder 20%. La loi prévoit cependant 2 exceptions où cet écart maximal de 20% peut, après attribution d’un siège, ne pas être respecté :
 - K1 : la commune est déjà en dehors de la limite des 20% et lui attribuer un siège la laisse toujours en dehors des 20%.
 - K2 : la commune n’a qu’un seul siège obtenu à l’étape de la proportionnelle à la plus forte moyenne, et après attribution d’un deuxième siège elle se retrouve hors de la limite des 20 %. Le conseil constitutionnel a ajouté une contrainte à cette exception : Si on fait cela pour une commune on doit le faire aussi pour toutes les autres communes plus peuplées qu’elle et qui, comme elle, n’ont qu’un seul siège obtenu à l’étape de la proportionnelle à la plus forte moyenne.
 
 Pas d'autres obligations.
 
-La formule de l'écart est :  $` Écart = 100 (\frac{Rs}{Rh} - 1) `$<br/>
+La formule de l'écart est : $` Écart = 100 \frac{Rs}{Rh} `$<br/>
+
+Mais le programme utilise : **$` Écart = 100 (\frac{Rs}{Rh} - 1) `$**<br/>
+Cette dormulation a l'avantage de donner 0 quand il n'y a pas d'écart, un nombre positif quand il y a une sur-représentation en sièges et un nombre négatif quand il y a une sous-représentation en sièges.
+
 Pour la définition de Rh (Représentativité en Habitants) et Rs (Représentativité en Sièges) se reporter à la page sur les [concepts-clés](Concepts)
+
+Quelques cas:
 
 > | Relation  | Écart   | Situation             | Exemple |
 > | --------- | ------- | ----------------------| ------: |
-> | Rs = Rh*4 | positif | 4 fois plus           |   +300% |
+> | Rs = Rh*4 | positif | Rs 4 fois trop grand  |   +300% |
 > | Rs > Rh   | positif | sur-représentation    |         |
 > | Rs = Rh   | nul     | représentation idéale |      0% |
 > | Rs < Rh   | négatif | sous-représentation   |         |
-> | Rs = Rh/4 | négatif | 4 fois moins          |    -75% |
-> | Rs << Rh  | négatif | cas extrème           |   -100% |
+> | Rs = Rh/4 | négatif | Rs 4 fois trop petit  |    -75% |
+> | Rs = 0    | négatif | cas extrême           |   -100% |
 
-Notons qu’il n’est pas possible de retirer des sièges et qu’attribuer un siège améliore toujours la représentativité en sièges. Donc, si une commune est en surreprésentation il ne sera pas possible de la faire baisser. Il n'y a donc rien à faire (ni arithmétiquement, ni politiquement) avec les communes qui ont un écart de représentativité de plus de +20%. (En général ce sont celles qui ont reçu un siège d'office).
+Notons que :
+- Il n’est pas possible de retirer des sièges.
+- Attribuer un siège améliore toujours la représentativité en sièges de la commune qui reçoit le siège<br/>
+mais dégrade la représentativité en sièges de toutes les autres communes.
+
+Si une commune a un Écart > 20% il ne sera donc pas possible de le faire baisser. Il n'y a pas de solution (ni arithmétiquement, ni politiquement) pour ces communes (En général ce sont celles qui ont reçu un siège d'office).
 
 ### Exemple
 
