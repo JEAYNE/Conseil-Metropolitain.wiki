@@ -60,9 +60,18 @@ Pour fixer les idées voici plusieurs cas d’évolutions de l’Écart de repr�
 
 ## Application
 
-Une fois cela compris, il y a deux méthodes pour attribuer ces sièges optionnels. Les deux consistent à calculer l’écart et attribuer le siège à la commune qui a l’écart le plus défavorable. Le plus défavorable étant une forte valeur négative : -30 est plus défavorable que -5 qui lui même est plus défavorable que +5 qui est lui même plus défavorable que +30.
+Une fois cela compris, il y a deux méthodes pour attribuer ces sièges optionnels. Les deux consistent à calculer l’écart des représentativités et attribuer le siège à la commune qui a l’écart le plus défavorable.
+
+> -30% est plus défavorable que -5% qui lui même est plus défavorable que +5% qui est lui même plus défavorable que +30%.
 
 Ce qui les distingue c’est sur quel écart est basé le classement : Çà peut être l’écart qui existe **AVANT** l'attribution le siège, ou bien  l’écart obtenu **APRÈS ** l'attribution du siège. Suivant l’écart choisit les résultats sont très différents.
 
-IMPORTANT: La méthode basée sur l’écart **APRÈS** attribution est déconseillée dans le cas des métropoles où les sièges de la ville centre excédant la moitié des sièges du conseil métropolitain ont été redistribué à d'autres communes (Onglet Limitations). Cette méthode va en effet attribuer les sièges optionnels à la ville centre afin de retrouver la proportionnalité perdue au moment de l’étape de limitation (et au moment de l'attribution des sièges d’office). Bien que explicitement autorisé par la loi ce n'est pas dans l'esprit de l'accord local...
+La divergence des deux méthodes peut être résumée ainsi :
+- la méthode **AVANT**  tient compte de la représentativité initiale, ce qui peut amener à attribuer un siège à une commune, certes sous-représentée, mais qui après attribution de ce siège se trouvera trop représentée (même si c'est moins de 20%). Vaut-il mieux rester à -18 ou passer a +18% ?
+- la méthode **APRÈS** tient compte de la représentativité finale, ceci évite des sur-représentations trop forte, mais risque d'ignorer de forte sous-représentations.
 
+A la question "Que vaut-il mieux : rester à -18% ou passer à +18% ?"
+- la méthode **AVANT** répond il vaut quitter le -18% peut importe où ça mènera.
+- la méthode **APRÈS** répond il faut pas aller à +18% peut importe d'où on vient.
+
+IMPORTANT: La méthode basée sur l’écart **APRÈS** attribution n'est pas adaptée aux métropoles dont les sièges de la ville centre excédant la moitié des sièges du conseil métropolitain ont été redistribué à d'autres communes (Onglet Limitations). Cette méthode va en effet attribuer les sièges optionnels (souvent tous les sièges) à la ville centre afin de recréer la proportionnalité perdue au moment de l’étape de limitation (et au moment de l'attribution des sièges d’office). Bien qu'explicitement autorisé par la loi ce n'est pas dans l'esprit d'un accord local ...
