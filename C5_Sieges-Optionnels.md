@@ -39,7 +39,7 @@ Notons que :
 - Attribuer un siège améliore toujours la représentativité en sièges de la commune qui reçoit le siège<br/>
 mais dégrade la représentativité en sièges de toutes les autres communes.
 
-Si une commune a un Écart > 20% il ne sera donc pas possible de le faire baisser. Il n'y a pas de solution (ni arithmétiquement, ni politiquement) pour ces communes (En général ce sont celles qui ont reçu un siège d'office).
+Si une commune a un Écart supérieur à +20% il ne sera donc pas possible de le faire baisser. Il n'y a pas de solution (ni arithmétique, ni politique) pour ces communes (En général ce sont celles qui ont reçu un siège d'office).
 
 ### Exemple
 
@@ -74,6 +74,8 @@ A la question "Que vaut-il mieux : rester à -18% ou passer à +18% ?"
 - la méthode **AVANT** répond qu'il vaut quitter le -18% peu importe où ça mènera.
 - la méthode **APRÈS** répond qu'il ne faut pas aller à +18% peu importe d'où on vient.
 
-IMPORTANT: La méthode basée sur l’écart **APRÈS** attribution n'est pas adaptée aux métropoles dont les sièges (de la ville centre) qui excédaient la moitié des sièges du conseil métropolitain ont été redistribué à d'autres communes (Onglet [Limitations](C4_Limitations)). Cette méthode va en effet attribuer les sièges optionnels (souvent tous les sièges) à la ville centre afin de recréer la proportionnalité perdue au moment de l’étape de limitation (et au moment de l'attribution des sièges d’office). Bien qu'explicitement autorisé par la loi ce n'est pas dans l'esprit d'un accord local ...
+⚠️ **TRÈS IMPORTANT**: 
+1. La méthode basée sur l’écart **APRÈS** attribution n'est pas adaptée aux métropoles dont les sièges (de la ville centre) qui excédaient la moitié des sièges du conseil métropolitain ont été redistribué à d'autres communes (Onglet [Limitations](C4_Limitations)). Cette méthode va en effet attribuer les sièges optionnels (souvent tous les sièges) à la ville centre afin de recréer la proportionnalité perdue au moment de l’étape de limitation (et au moment de l'attribution des [sièges d’office](C3_Siege-d-Office)). Bien qu'explicitement autorisé par la loi certains pensent que ce n'est pas dans l'esprit d'un accord local ...
+2. Peu importe la méthode employée (AVANT, APRÈS, autre, politique), les ±20% sont évalués sur le résultat final (APRÈS attribution du siège)
 
-> NOTE: Dans l'application de la proportionnelle à la plus forte moyenne, c'est de la moyenne **APRÈS** attribution du siège qui est utilisée.
+> NOTE: Dans l'application de la proportionnelle à la [plus forte moyenne](C2_Plus-Forte-Moyenne), c'est de la moyenne **APRÈS** attribution du siège qui est utilisée.
