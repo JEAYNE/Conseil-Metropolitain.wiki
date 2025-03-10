@@ -74,8 +74,8 @@ A la question "Que vaut-il mieux : rester à -18% ou passer à +18% ?"
 - la méthode **AVANT** répond qu'il vaut quitter le -18% peu importe où ça mènera.
 - la méthode **APRÈS** répond qu'il ne faut pas aller à +18% peu importe d'où on vient.
 
-⚠️ **TRÈS IMPORTANT**: 
-1. La méthode basée sur l’écart **APRÈS** attribution n'est pas adaptée aux métropoles dont les sièges (de la ville centre) qui excédaient la moitié des sièges du conseil métropolitain ont été redistribué à d'autres communes (Onglet [Limitations](C4_Limitations)). Cette méthode va en effet attribuer les sièges optionnels (souvent tous les sièges) à la ville centre afin de recréer la proportionnalité perdue au moment de l’étape de limitation (et au moment de l'attribution des [sièges d’office](C3_Siege-d-Office)). Bien qu'explicitement autorisé par la loi certains pensent que ce n'est pas dans l'esprit d'un accord local ...
-2. Peu importe la méthode employée (AVANT, APRÈS, autre, politique), les ±20% sont évalués sur le résultat final (APRÈS attribution du siège)
+⚠️ **TRÈS IMPORTANT**
+1. La méthode basée sur l’écart **APRÈS** attribution n'est pas adaptée aux métropoles dont les sièges (de la ville centre) qui excédaient la moitié des sièges du conseil métropolitain ont été redistribué à d'autres communes (Onglet [Limitations](C4_Limitations)). Cette méthode va en effet attribuer les sièges optionnels (souvent tous les sièges) à la ville centre afin de recréer la proportionnalité perdue au moment de l’étape de limitation (et au moment de l'attribution des [sièges d’office](C3_Siege-d-Office)). Bien qu'explicitement autorisé par la loi certains pensent que ce n'est pas dans l'esprit d'un accord local ... De plus, cette attribution de nombreux sièges à la ville centre peu se heurter à la limitation imposée par le nombre de conseillers municipaux de cette ville.
+2. Peu importe la méthode employée (AVANT, APRÈS, autre, politique), les ±20% sont évalués sur le résultat final, donc APRÈS l'attribution des sièges optionnels.
 
 > NOTE: Dans l'application de la proportionnelle à la [plus forte moyenne](C2_Plus-Forte-Moyenne), c'est de la moyenne **APRÈS** attribution du siège qui est utilisée.
