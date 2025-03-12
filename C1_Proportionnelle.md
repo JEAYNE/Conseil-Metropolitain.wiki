@@ -16,14 +16,14 @@ Dans notre situation on cherche à calculer le nombre de sièges de la commune d
 
 ### Exemple
 
-Si pour une métropole de 220'000 habitants il y a un total de 61 sièges à attribuer, <br/>
-Alors une commune de 15'000 habitant a droit à combien de sièges au conseil métropolitain ?
+Si pour une métropole de 220'000 habitants il y a un total de 61 sièges à attribuer,<br/>
+alors une commune de 15'000 habitant a droit à combien de sièges au conseil métropolitain ?
 
 $`SiègesCommune = 15000 \frac{61}{220000} = 4.16 `$ sièges
 
 ## Arrondi
 
-On ne peut attribuer à une communes 4.16 sieges ou 0.97 sièges. Il faut arrondir à un nombre entier.
+On ne peut pas attribuer à une communes 4.16 sieges ou 0.97 sièges. Il faut arrondir à un nombre entier.
 
 Si on arrondissait à l’entier supérieur 4.1 ou 4.9 donneraient 5 sièges.<br/>
 Avec cette méthode d’arrondi on se retrouverait toujours avec plus de sièges attribués que le total de sièges attribuables.
@@ -31,8 +31,8 @@ Avec cette méthode d’arrondi on se retrouverait toujours avec plus de sièges
 Si on arrondissait à l’entier le plus proche 4.1 donnerait 4 sièges, mais 4.9 donnerait 5 sièges.<br/>
 Avec cette méthode d’arrondi on pourrait se retrouver aussi bien avec trop ou pas assez de sièges attribués.
 
-C'est pourquoi la loi impose de toujours d’arrondir à l’entier **inférieur** le plus proche. Donc 4.1 et 4.9 donnent 4 sièges.<br/>
-Avec cette méthode d’arrondi il est certain que tous les sièges attribuables ne seront pas attribués et certaines communes 
+C'est pourquoi la loi impose de toujours arrondir à l’entier **inférieur** le plus proche. Donc 4.1 et 4.9 donnent 4 sièges.<br/>
+Avec cette méthode d’arrondi il est **certain** que tous les sièges attribuables ne seront pas attribués et certaines communes 
 auront, malgré tout, zéro siège car leur nombre de sièges, à la proportionnelle simple, est inférieur à 1 donc arrondi à zéro.
 
 Dans notre exemple une commune de 3500 habitants aurait  $`3500 \frac{61}{220000} = 0.97`$ donc zéro siège. 
