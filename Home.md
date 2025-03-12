@@ -1,4 +1,4 @@
-Bonjour!
+Bonjour! <img align="right" src="https://raw.githubusercontent.com/JEAYNE/Conseil-Metropolitain/main/src/resources/app.png">
 
 Cette documentation en ligne remplace la documentation qui fut un temps incluse avec le programme. 
 
