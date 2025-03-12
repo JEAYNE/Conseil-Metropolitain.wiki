@@ -12,14 +12,14 @@ Le principe de la proportionnelle implique que l'on ai égalité entre la moyenn
 
 Dans notre situation on cherche à calculer le nombre de sièges de la commune donc on en deduit :
 
- $`SiègesCommunes = PopulationCommune. \frac{SiègesMétropole}{PopulationMétropole}`$
+ $`SiègesCommune = PopulationCommune. \frac{SiègesMétropole}{PopulationMétropole}`$
 
 ### Exemple
 
 Si pour une métropole de 220'000 habitants il y a un total de 61 sièges à attribuer, <br/>
 Alors une commune de 15'000 habitant a droit à combien de sièges au conseil métropolitain ?
 
-$`SiègesCommunes = 15000 \frac{61}{220000} = 4.16 `$ sièges
+$`SiègesCommune = 15000 \frac{61}{220000} = 4.16 `$ sièges
 
 ## Arrondi
 
